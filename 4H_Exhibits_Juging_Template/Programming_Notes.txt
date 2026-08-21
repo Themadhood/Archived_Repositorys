@@ -1,0 +1,24 @@
+Possible problems
++ when searched if multiple records ar found
+        - let the user deside best match
++ not restart application every day
+
+Work flow
++ find template
++ copy X templates to destination
++ show finished pop-up
+
+extra
++ error ()
++ request feature ()
+
+other
++ read location
++ copy files to a destination
++ do print out
+
+Menu
++ select excel
++ select template folder
++ suggest edit
++ report Error
