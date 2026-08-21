@@ -1,0 +1,11 @@
+01:40 create project, ask questions
+01:00 read Excel Format rows into records
+06:45 Settings save and load
+02:00 made defs to find, copy, clone, and rename Evaluations
+09:57 backend and automation
+12:24 make front end GUI
+01:33 entry record functions
+04:25 GUI drivers
+02:23 test application
+06:40 debug
+04:06 build server and client
